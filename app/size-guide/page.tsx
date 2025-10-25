@@ -1,11 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { 
-  UserIcon,
-  RulerIcon,
-  InformationCircleIcon
-} from '@heroicons/react/24/outline'
+import { UserIcon, ScaleIcon, InformationCircleIcon } from '@heroicons/react/24/outline';
 
 export default function SizeGuidePage() {
   const sizeCharts = {
@@ -66,7 +62,7 @@ export default function SizeGuidePage() {
             animate={{ opacity: 1, y: 0 }}
             className="text-center"
           >
-            <RulerIcon className="h-16 w-16 text-primary-500 mx-auto mb-6" />
+            <ScaleIcon className="h-16 w-16 text-primary-500 mx-auto mb-6" />
             <h1 className="text-5xl font-display font-bold text-gray-900 mb-6">
               Size Guide
             </h1>
